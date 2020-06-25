@@ -48,9 +48,33 @@
 <img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/刷_目檔_blocks (3).png"> <BR>
 <img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/OnClick目檔_blocks (4).png"> <BR>
 <img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/OnTimer_播影目_blocks (5).png"> <BR>
+<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/刷_目檔目_blocks (6).png">
 </details>
 
+
+# 播放
+
+<pre>
+</pre>
+
+<details>
+<summary>展開</summary>
+<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/Play歌目_blocks (7).png">
+<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/Stop歌目_blocks (8).png">
+<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/更_排_目檔_blocks (9).png">
+<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/變_上次讀格_blocks (10).png">
+<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/變_讀_目播_blocks (11).png">
+</details>
+
+
 未知
+
+<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/按鈕_播目_blocks (12).png">
+<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/on播_目_blocks (13).png">
+<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/on播2_目_blocks (14).png">
+<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/按鈕_編輯_目_blocks (15).png">
+<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/按鈕_播e_blocks (16).png">
+<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/按鈕_結edit_blocks (17).png">
 
 <img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/">
 <img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/">
