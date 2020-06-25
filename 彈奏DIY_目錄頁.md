@@ -7,8 +7,6 @@
 
 <details>
 <summary>展開</summary>
-詳細內容
-
 <img width=600 src="
 https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/load2.PNG
 ">
@@ -20,12 +18,17 @@ https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/load.PNG
 
 # 在目錄頁顯示log
 
+<details>
+<summary>展開</summary>
 <img width=200 src="
 https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/log.PNG
 ">
+</details>
 
 # 目錄頁
 
+<details>
+<summary>展開</summary>
 <img width=600 src="
 https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/menu.PNG
 "> <BR>
@@ -35,6 +38,12 @@ https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/menu2.PNG
 <img width=200 src="
 https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/menu3.PNG
 ">
+</details>
+
+
+
+
+未知
 
 <img  src="
 https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/Do%E8%87%AA%E5%8B%95_blocks%20(36).png
