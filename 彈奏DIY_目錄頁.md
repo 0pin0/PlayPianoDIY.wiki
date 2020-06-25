@@ -5,12 +5,18 @@
 
 # 讀取畫面
 
+<details>
+<summary>展開</summary>
+詳細內容
+
 <img width=600 src="
 https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/load2.PNG
 ">
 <img width=200 src="
 https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/load.PNG
 ">
+</details>
+
 
 # 在目錄頁顯示log
 
