@@ -48,33 +48,59 @@
 <img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/刷_目檔_blocks (3).png"> <BR>
 <img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/OnClick目檔_blocks (4).png"> <BR>
 <img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/OnTimer_播影目_blocks (5).png"> <BR>
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/刷_目檔目_blocks (6).png">
+<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/刷_目檔目_blocks (6).png"> <BR>
 </details>
 
 
 # 播放
 
 <pre>
+點擊歌曲鈕會預覽內容，試聽歌曲，更新排行。
+試聽前要先停播歌曲。
 </pre>
 
 <details>
 <summary>展開</summary>
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/Play歌目_blocks (7).png">
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/Stop歌目_blocks (8).png">
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/更_排_目檔_blocks (9).png">
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/變_上次讀格_blocks (10).png">
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/變_讀_目播_blocks (11).png">
+<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/Play歌目_blocks (7).png"> <BR>
+<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/Stop歌目_blocks (8).png"> <BR>
+<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/更_排_目檔_blocks (9).png"> <BR>
+<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/變_上次讀格_blocks (10).png"> <BR>
+<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/變_讀_目播_blocks (11).png"> <BR>
+</details>
+
+# 選定歌曲，進行遊戲
+
+<pre>
+點擊歌曲鈕會預覽內容，試聽歌曲，更新排行。
+試聽前要先停播歌曲。
+</pre>
+
+<details>
+<summary>展開</summary>
+<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/按鈕_播目_blocks (12).png"> <BR>
+<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/on播_目_blocks (13).png"> <BR>
+<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/on播2_目_blocks (14).png"> <BR>
 </details>
 
 
-未知
+# 編輯選擇歌曲
 
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/按鈕_播目_blocks (12).png">
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/on播_目_blocks (13).png">
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/on播2_目_blocks (14).png">
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/按鈕_編輯_目_blocks (15).png">
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/按鈕_播e_blocks (16).png">
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/按鈕_結edit_blocks (17).png">
+<pre>
+點擊歌曲鈕選擇歌曲後，按編輯鈕編輯。
+(停用)在編輯頁，按播放鈕進行遊戲。
+在編輯頁，按結束編輯鈕返回目錄。
+</pre>
+
+<details>
+<summary>展開</summary>
+<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/按鈕_編輯_目_blocks (15).png"> <BR>
+<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/按鈕_播e_blocks (16).png"> <BR>
+<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/按鈕_結edit_blocks (17).png"> <BR>
+</details>
+
+
+# 未知
+
 
 <img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/">
 <img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/">
