@@ -99,6 +99,37 @@
 </details>
 
 
+# 中止播放
+
+變_等存排_blocks (18).png
+按鈕_中止_播_blocks (19).png
+On_停播_t_blocks (20).png
+On停播_db_blocks (21).png
+
+# 捲動檔案清單
+
+按鈕_檔目_blocks (22).png
+變_捲_檔列_blocks (23).png
+slider_檔列_位_blocks (24).png
+
+# 播放
+
+play_音目_blocks (25).png
+stop_音目_blocks (26).png
+播_影目_blocks (27).png
+stop_影目_blocks (28).png
+播_w影目_blocks (29).png
+Stop_w影_blocks (30).png
+OnTimer讀_blocks (31).png
+ToLoad_blocks (32).png
+
+# 自動重播
+
+變_要自重_blocks (33).png
+按鈕_設_blocks (34).png
+OnTimer_自動_blocks (35).png
+Do自動_blocks (36).png
+
 # 未知
 
 
