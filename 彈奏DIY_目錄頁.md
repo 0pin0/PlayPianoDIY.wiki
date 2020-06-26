@@ -3,7 +3,9 @@
 
 ***
 
-# 讀取畫面
+# UI 部份
+
+## 讀取畫面
 
 <details>
 <summary>展開</summary>
@@ -12,14 +14,14 @@
 </details>
 
 
-# 在目錄頁顯示log
+## 在目錄頁顯示log
 
 <details>
 <summary>展開</summary>
 <img width=200 src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/log.PNG">
 </details>
 
-# 目錄頁
+## 目錄頁
 
 <details>
 <summary>展開</summary>
@@ -30,9 +32,10 @@
 
 
 
+# Code 部份
+ 
 
-
-# 目錄頁的檔案按鈕
+## 目錄頁的檔案按鈕
 
 <pre>
 切換到目錄頁時，會刷新元件。
@@ -40,19 +43,30 @@
 點擊檔案鈕時，會在右方顯示影片/名稱/長度/按鍵數/排行。
 </pre>
 
-<details>
-<summary>展開</summary>
+<details><summary>展開 變_目檔</summary>
 <img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/變_目檔L_blocks.png"> <BR>
+</details>
+<details><summary>展開 刷_目</summary>
 <img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/刷_目blocks (1).png"> <BR>
+</details>
+<details><summary>展開 刷_目檔列</summary>
 <img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/刷_目檔列_blocks (2).png"> <BR>
+</details>
+<details><summary>展開 刷_目檔</summary>
 <img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/刷_目檔_blocks (3).png"> <BR>
+</details>
+<details><summary>展開 OnClick目檔</summary>
 <img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/OnClick目檔_blocks (4).png"> <BR>
+</details>
+<details><summary>展開 OnTimer_播影目</summary>
 <img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/OnTimer_播影目_blocks (5).png"> <BR>
+</details>
+<details><summary>展開 刷_目檔目</summary>
 <img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/刷_目檔目_blocks (6).png"> <BR>
 </details>
 
 
-# 播放
+## 播放
 
 <pre>
 點擊歌曲鈕會預覽內容，試聽歌曲，更新排行。
@@ -68,7 +82,7 @@
 <img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/變_讀_目播_blocks (11).png"> <BR>
 </details>
 
-# 選定歌曲，進行遊戲
+## 選定歌曲，進行遊戲
 
 <pre>
 點擊歌曲鈕會預覽內容，試聽歌曲，更新排行。
@@ -83,7 +97,7 @@
 </details>
 
 
-# 編輯選擇歌曲
+## 編輯選擇歌曲
 
 <pre>
 點擊歌曲鈕選擇歌曲後，按編輯鈕編輯。
@@ -99,7 +113,7 @@
 </details>
 
 
-# 中止播放
+## 中止播放
 
 <pre>
 在播放頁按停止鈕停播，要show讀取頁，
@@ -116,7 +130,7 @@
 <img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/On停播_db_blocks (21).png"> <BR>
 </details>
 
-# 捲動檔案清單
+## 捲動檔案清單
 
 <pre>
 用list管理檔案鈕
@@ -129,7 +143,7 @@
 <img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/slider_檔列_位_blocks (24).png"> <BR>
 </details>
 
-# 播放
+## 播放
 
 <pre>
 在目錄頁播放/停止，3種檔案。
@@ -148,7 +162,7 @@
 <img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/ToLoad_blocks (32).png"> <BR>
 </details>
 
-# 自動重播
+## 自動重播
 
 <pre>
 在正常播放完畢時，計時3秒執行播放。 <br>
@@ -168,4 +182,4 @@
 [首頁](https://github.com/0pin0/HomeProj/wiki)
 [返回](https://github.com/0pin0/PlayPianoDIY/wiki)
 
-# END
+## END
