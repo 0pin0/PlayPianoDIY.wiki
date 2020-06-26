@@ -101,6 +101,11 @@
 
 # 中止播放
 
+在播放頁按停止鈕停播，要show讀取頁，
+再計時1秒後執行上傳分數，
+當存入db完成時，關讀取頁，顯示目錄頁。
+
+
 變_等存排_blocks (18).png
 按鈕_中止_播_blocks (19).png
 On_停播_t_blocks (20).png
@@ -108,11 +113,16 @@ On停播_db_blocks (21).png
 
 # 捲動檔案清單
 
+用list管理檔案鈕
+
 按鈕_檔目_blocks (22).png
 變_捲_檔列_blocks (23).png
 slider_檔列_位_blocks (24).png
 
 # 播放
+
+在目錄頁播放/停止，3種檔案。
+切換load頁，並計時後執行讀取。
 
 play_音目_blocks (25).png
 stop_音目_blocks (26).png
@@ -124,6 +134,9 @@ OnTimer讀_blocks (31).png
 ToLoad_blocks (32).png
 
 # 自動重播
+
+在正常播放完畢時，計時3秒執行播放。 <br>
+播放頁按中止播放，不會重播。 <br>
 
 變_要自重_blocks (33).png
 按鈕_設_blocks (34).png
