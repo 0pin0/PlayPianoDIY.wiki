@@ -25,7 +25,7 @@
 ## 讀取畫面
 
 <details>
-<summary>展開</summary>
+<summary>展開 第一層</summary>
 <img width=600 src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/load2.PNG">
 <img width=200 src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/load.PNG">
 </details>
@@ -34,14 +34,14 @@
 ## 在目錄頁顯示log
 
 <details>
-<summary>展開</summary>
+<summary>展開 第一層</summary>
 <img width=200 src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/log.PNG">
 </details>
 
 ## 目錄頁
 
 <details>
-<summary>展開</summary>
+<summary>展開 第一層</summary>
 <img width=600 src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/menu.PNG"> <BR>
 <img width=200 src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/menu2.PNG">
 <img width=200 src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/menu3.PNG">
@@ -60,7 +60,7 @@
 
 ## 目錄頁的檔案按鈕
 
-<details><summary>展開</summary>
+<details><summary>展開 第一層</summary>
 
 <pre>
 切換到目錄頁時，會讀取目錄頁需要的db資料(歌曲檔名/長度/按鍵數)，再刷新檔案清單元件，
@@ -102,7 +102,7 @@
 
 ## 捲動檔案清單
 
-<details><summary>展開</summary>
+<details><summary>展開 第一層</summary>
 
 <pre>
 用list管理檔案鈕，拖拉slider時會計算顯示歌曲位置。
@@ -123,7 +123,7 @@
 
 ## 點擊檔案鈕，預覽播放歌曲
 
-<details><summary>展開</summary>
+<details><summary>展開 第一層</summary>
 
 <pre>
 點擊歌曲鈕會預覽內容，試聽歌曲，更新排行。
@@ -153,7 +153,7 @@
 
 ## 預覽播放歌曲
 
-<details><summary>展開</summary>
+<details><summary>展開 第一層</summary>
 
 <pre>
 在目錄頁播放/停止，3種檔案。
@@ -183,7 +183,7 @@
 
 ## 選定歌曲，進行遊戲
 
-<details><summary>展開</summary>
+<details><summary>展開 第一層</summary>
 
 <pre>
 點擊歌曲鈕會預覽內容，試聽歌曲，更新排行。
@@ -207,7 +207,7 @@
 
 ## 中止遊戲，返回目錄
 
-<details><summary>展開</summary>
+<details><summary>展開 第一層</summary>
 
 <pre>
 在播放頁按停止鈕停播，要show讀取頁，
@@ -231,7 +231,7 @@
 
 ## 編輯選擇歌曲
 
-<details><summary>展開</summary>
+<details><summary>展開 第一層</summary>
 
 <pre>
 點擊歌曲鈕選擇歌曲後，按編輯鈕編輯。
@@ -254,7 +254,7 @@
 
 ## 切換load頁
 
-<details><summary>展開</summary>
+<details><summary>展開 第一層</summary>
 
 <pre>
 切換load頁的timer。
@@ -272,7 +272,7 @@
 
 ## 自動重播
 
-<details><summary>展開</summary>
+<details><summary>展開 第一層</summary>
 
 <pre>
 在正常播放完畢時，計時3秒執行播放。 <br>
