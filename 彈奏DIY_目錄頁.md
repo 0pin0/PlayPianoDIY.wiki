@@ -1,6 +1,20 @@
 [首頁](https://github.com/0pin0/HomeProj/wiki)
 [返回](https://github.com/0pin0/PlayPianoDIY/wiki)
 
+***
+# 目錄
+
+[UI 部份]() <BR>
+讀取畫面, 在目錄頁顯示log, 目錄頁
+
+[Code 部份]() <BR>
+目錄頁的檔案按鈕, 捲動檔案清單 <BR>
+點擊檔案鈕，預覽播放歌曲。預覽播放歌曲 <BR>
+選定歌曲，進行遊戲 <BR>
+中止遊戲，返回目錄 <BR>
+編輯選擇歌曲 <BR>
+切換load頁 <BR>
+自動重播 <BR>
 
 
 <BR><BR>
@@ -262,6 +276,8 @@
 <img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/Do自動_blocks (36).png"> <BR>
 </details>
 
+
+[目錄]()
 <BR><BR><BR><BR></details>
 
 
