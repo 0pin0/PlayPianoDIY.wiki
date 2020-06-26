@@ -101,54 +101,67 @@
 
 # 中止播放
 
+<pre>
 在播放頁按停止鈕停播，要show讀取頁，
 再計時1秒後執行上傳分數，
 當存入db完成時，關讀取頁，顯示目錄頁。
+</pre>
 
 
-變_等存排_blocks (18).png
-按鈕_中止_播_blocks (19).png
-On_停播_t_blocks (20).png
-On停播_db_blocks (21).png
+<details>
+<summary>展開</summary>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/變_等存排_blocks (18).png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/按鈕_中止_播_blocks (19).png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/On_停播_t_blocks (20).png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/On停播_db_blocks (21).png"> <BR>
+</details>
 
 # 捲動檔案清單
 
+<pre>
 用list管理檔案鈕
+</pre>
 
-按鈕_檔目_blocks (22).png
-變_捲_檔列_blocks (23).png
-slider_檔列_位_blocks (24).png
+<details>
+<summary>展開</summary>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/按鈕_檔目_blocks (22).png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/變_捲_檔列_blocks (23).png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/slider_檔列_位_blocks (24).png"> <BR>
+</details>
 
 # 播放
 
+<pre>
 在目錄頁播放/停止，3種檔案。
 切換load頁，並計時後執行讀取。
+</pre>
 
-play_音目_blocks (25).png
-stop_音目_blocks (26).png
-播_影目_blocks (27).png
-stop_影目_blocks (28).png
-播_w影目_blocks (29).png
-Stop_w影_blocks (30).png
-OnTimer讀_blocks (31).png
-ToLoad_blocks (32).png
+<details>
+<summary>展開</summary>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/play_音目_blocks (25).png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/stop_音目_blocks (26).png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/播_影目_blocks (27).png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/stop_影目_blocks (28).png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/播_w影目_blocks (29).png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/Stop_w影_blocks (30).png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/OnTimer讀_blocks (31).png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/ToLoad_blocks (32).png"> <BR>
+</details>
 
 # 自動重播
 
+<pre>
 在正常播放完畢時，計時3秒執行播放。 <br>
 播放頁按中止播放，不會重播。 <br>
+</pre>
 
-變_要自重_blocks (33).png
-按鈕_設_blocks (34).png
-OnTimer_自動_blocks (35).png
-Do自動_blocks (36).png
-
-# 未知
-
-
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/">
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/">
-
+<details>
+<summary>展開</summary>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/變_要自重_blocks (33).png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/按鈕_設_blocks (34).png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/OnTimer_自動_blocks (35).png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/Do自動_blocks (36).png"> <BR>
+</details>
 
 
 ***
@@ -156,4 +169,3 @@ Do自動_blocks (36).png
 [返回](https://github.com/0pin0/PlayPianoDIY/wiki)
 
 # END
-                                                            
