@@ -44,30 +44,35 @@
 ## 目錄頁的檔案按鈕
 
 <pre>
-切換到目錄頁時，會刷新元件。
+切換到目錄頁時，會讀取目錄頁需要的db資料(歌曲檔名/長度/按鍵數)，再刷新檔案清單元件，
+    接著停止播放歌曲，並處理自動重玩流程。
 檔案按鈕列表，會顯示歌曲資料，目前選擇/上次播放歌曲。
+</pre>
+
+<details><summary>變_目檔</summary>
+<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/變_目檔L_blocks.png"> <BR>
+</details>
+<details><summary>刷_目</summary>
+<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/刷_目blocks (1).png"> <BR>
+</details>
+<details><summary>刷_目檔列</summary>
+<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/刷_目檔列_blocks (2).png"> <BR>
+</details>
+<details><summary>刷_目檔</summary>
+<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/刷_目檔_blocks (3).png"> <BR>
+</details>
+
+<pre>
 點擊檔案鈕時，會在右方顯示影片/名稱/長度/按鍵數/排行。
 </pre>
 
-<details><summary>展開 變_目檔</summary>
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/變_目檔L_blocks.png"> <BR>
-</details>
-<details><summary>展開 刷_目</summary>
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/刷_目blocks (1).png"> <BR>
-</details>
-<details><summary>展開 刷_目檔列</summary>
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/刷_目檔列_blocks (2).png"> <BR>
-</details>
-<details><summary>展開 刷_目檔</summary>
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/刷_目檔_blocks (3).png"> <BR>
-</details>
-<details><summary>展開 OnClick目檔</summary>
+<details><summary>OnClick目檔</summary>
 <img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/OnClick目檔_blocks (4).png"> <BR>
 </details>
-<details><summary>展開 OnTimer_播影目</summary>
+<details><summary>OnTimer_播影目</summary>
 <img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/OnTimer_播影目_blocks (5).png"> <BR>
 </details>
-<details><summary>展開 刷_目檔目</summary>
+<details><summary>刷新_目前檔案資訊 of目錄頁</summary>
 <img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/刷_目檔目_blocks (6).png"> <BR>
 </details>
 
@@ -79,19 +84,19 @@
 試聽前要先停播歌曲。
 </pre>
 
-<details><summary>展開 Play歌目</summary>
+<details><summary>Play歌目</summary>
 <img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/Play歌目_blocks (7).png"> <BR>
 </details>
-<details><summary>展開 Stop歌目</summary>
+<details><summary>Stop歌目</summary>
 <img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/Stop歌目_blocks (8).png"> <BR>
 </details>
-<details><summary>展開 更_排_目檔</summary>
+<details><summary>更_排_目檔</summary>
 <img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/更_排_目檔_blocks (9).png"> <BR>
 </details>
-<details><summary>展開 變_上次讀格</summary>
+<details><summary>變_上次讀格</summary>
 <img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/變_上次讀格_blocks (10).png"> <BR>
 </details>
-<details><summary>展開 變_讀_目播</summary>
+<details><summary>變_讀_目播</summary>
 <img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/變_讀_目播_blocks (11).png"> <BR>
 </details>
 
@@ -102,13 +107,13 @@
 試聽前要先停播歌曲。
 </pre>
 
-<details><summary>展開 按鈕_播目</summary>
+<details><summary>按鈕_播目</summary>
 <img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/按鈕_播目_blocks (12).png"> <BR>
 </details>
-<details><summary>展開 on播_目</summary>
+<details><summary>on播_目</summary>
 <img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/on播_目_blocks (13).png"> <BR>
 </details>
-<details><summary>展開 on播2_目</summary>
+<details><summary>on播2_目</summary>
 <img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/on播2_目_blocks (14).png"> <BR>
 </details>
 
