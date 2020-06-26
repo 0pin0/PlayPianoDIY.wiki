@@ -1,9 +1,12 @@
 [首頁](https://github.com/0pin0/HomeProj/wiki)
 [返回](https://github.com/0pin0/PlayPianoDIY/wiki)
 
-***
 
+
+<BR><BR>
+***
 # UI 部份
+***
 
 ## 讀取畫面
 
@@ -32,7 +35,10 @@
 
 
 
+<BR><BR><BR><BR><BR>
+***
 # Code 部份
+***
  
 
 ## 目錄頁的檔案按鈕
@@ -73,12 +79,19 @@
 試聽前要先停播歌曲。
 </pre>
 
-<details>
-<summary>展開</summary>
+<details><summary>展開 Play歌目</summary>
 <img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/Play歌目_blocks (7).png"> <BR>
+</details>
+<details><summary>展開 Stop歌目</summary>
 <img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/Stop歌目_blocks (8).png"> <BR>
+</details>
+<details><summary>展開 更_排_目檔</summary>
 <img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/更_排_目檔_blocks (9).png"> <BR>
+</details>
+<details><summary>展開 變_上次讀格</summary>
 <img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/變_上次讀格_blocks (10).png"> <BR>
+</details>
+<details><summary>展開 變_讀_目播</summary>
 <img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/變_讀_目播_blocks (11).png"> <BR>
 </details>
 
@@ -89,10 +102,13 @@
 試聽前要先停播歌曲。
 </pre>
 
-<details>
-<summary>展開</summary>
+<details><summary>展開 按鈕_播目</summary>
 <img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/按鈕_播目_blocks (12).png"> <BR>
+</details>
+<details><summary>展開 on播_目</summary>
 <img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/on播_目_blocks (13).png"> <BR>
+</details>
+<details><summary>展開 on播2_目</summary>
 <img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/on播2_目_blocks (14).png"> <BR>
 </details>
 
@@ -105,8 +121,7 @@
 在編輯頁，按結束編輯鈕返回目錄。
 </pre>
 
-<details>
-<summary>展開</summary>
+<details><summary>展開</summary>
 <img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/按鈕_編輯_目_blocks (15).png"> <BR>
 <img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/按鈕_播e_blocks (16).png"> <BR>
 <img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/按鈕_結edit_blocks (17).png"> <BR>
@@ -178,6 +193,7 @@
 </details>
 
 
+<BR><BR><BR><BR><BR>
 ***
 [首頁](https://github.com/0pin0/HomeProj/wiki)
 [返回](https://github.com/0pin0/PlayPianoDIY/wiki)
