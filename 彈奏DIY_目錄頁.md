@@ -47,6 +47,9 @@
 <img width=200 src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/menu3.PNG">
 </details>
 
+[目錄](https://github.com/0pin0/PlayPianoDIY/wiki/%E5%BD%88%E5%A5%8FDIY_%E7%9B%AE%E9%8C%84%E9%A0%81#%E7%9B%AE%E9%8C%84) <BR>
+***
+
 
 
 <BR><BR><BR><BR><BR>
@@ -92,6 +95,7 @@
 <img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/刷_目檔目_blocks (6).png"> <BR>
 </details>
 
+[目錄](https://github.com/0pin0/PlayPianoDIY/wiki/%E5%BD%88%E5%A5%8FDIY_%E7%9B%AE%E9%8C%84%E9%A0%81#%E7%9B%AE%E9%8C%84) <BR>
 <BR><BR><BR><BR></details>
 
 
@@ -112,6 +116,7 @@
 <img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/slider_檔列_位_blocks (24).png"> <BR>
 </details>
 
+[目錄](https://github.com/0pin0/PlayPianoDIY/wiki/%E5%BD%88%E5%A5%8FDIY_%E7%9B%AE%E9%8C%84%E9%A0%81#%E7%9B%AE%E9%8C%84) <BR>
 <BR><BR><BR><BR></details>
 
 
@@ -141,6 +146,7 @@
 <img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/變_讀_目播_blocks (11).png"> <BR>
 </details>
 
+[目錄](https://github.com/0pin0/PlayPianoDIY/wiki/%E5%BD%88%E5%A5%8FDIY_%E7%9B%AE%E9%8C%84%E9%A0%81#%E7%9B%AE%E9%8C%84) <BR>
 <BR><BR><BR><BR></details>
 
 
@@ -169,6 +175,7 @@
 <img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/Stop_w影_blocks (30).png"> <BR>
 </details>
 
+[目錄](https://github.com/0pin0/PlayPianoDIY/wiki/%E5%BD%88%E5%A5%8FDIY_%E7%9B%AE%E9%8C%84%E9%A0%81#%E7%9B%AE%E9%8C%84) <BR>
 <BR><BR><BR><BR></details>
 
 
@@ -193,6 +200,7 @@
 <img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/on播2_目_blocks (14).png"> <BR>
 </details>
 
+[目錄](https://github.com/0pin0/PlayPianoDIY/wiki/%E5%BD%88%E5%A5%8FDIY_%E7%9B%AE%E9%8C%84%E9%A0%81#%E7%9B%AE%E9%8C%84) <BR>
 <BR><BR><BR><BR></details>
 
 
@@ -216,6 +224,7 @@
 <img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/On停播_db_blocks (21).png"> <BR>
 </details>
 
+[目錄](https://github.com/0pin0/PlayPianoDIY/wiki/%E5%BD%88%E5%A5%8FDIY_%E7%9B%AE%E9%8C%84%E9%A0%81#%E7%9B%AE%E9%8C%84) <BR>
 <BR><BR><BR><BR></details>
 
 
@@ -238,6 +247,7 @@
 <img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/按鈕_結edit_blocks (17).png"> <BR>
 </details>
 
+[目錄](https://github.com/0pin0/PlayPianoDIY/wiki/%E5%BD%88%E5%A5%8FDIY_%E7%9B%AE%E9%8C%84%E9%A0%81#%E7%9B%AE%E9%8C%84) <BR>
 <BR><BR><BR><BR></details>
 
 
@@ -256,6 +266,7 @@
 <img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/ToLoad_blocks (32).png"> <BR>
 </details>
 
+[目錄](https://github.com/0pin0/PlayPianoDIY/wiki/%E5%BD%88%E5%A5%8FDIY_%E7%9B%AE%E9%8C%84%E9%A0%81#%E7%9B%AE%E9%8C%84) <BR>
 <BR><BR><BR><BR></details>
 
 
@@ -277,7 +288,7 @@
 </details>
 
 
-[目錄]()
+[目錄](https://github.com/0pin0/PlayPianoDIY/wiki/%E5%BD%88%E5%A5%8FDIY_%E7%9B%AE%E9%8C%84%E9%A0%81#%E7%9B%AE%E9%8C%84) <BR>
 <BR><BR><BR><BR></details>
 
 
