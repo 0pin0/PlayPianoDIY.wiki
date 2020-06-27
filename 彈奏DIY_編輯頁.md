@@ -8,6 +8,8 @@
 編輯頁:左方，中間，右方，gm，設定 <br>
 影片頁: 影片檔，youtube影片
 
+[Code 部份](https://github.com/0pin0/PlayPianoDIY/wiki/%E5%BD%88%E5%A5%8FDIY_%E7%B7%A8%E8%BC%AF%E9%A0%81/_edit#code-%E9%83%A8%E4%BB%BD) <>
+
 
 <BR><BR>
 ***
@@ -30,7 +32,7 @@
 <img width=200 src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/影片2.PNG"> <BR>
 </details>
 
-[目錄](https://github.com/0pin0/PlayPianoDIY/wiki/%E5%BD%88%E5%A5%8FDIY_%E7%9B%AE%E9%8C%84%E9%A0%81#%E7%9B%AE%E9%8C%84) <BR>
+[目錄](https://github.com/0pin0/PlayPianoDIY/wiki/%E5%BD%88%E5%A5%8FDIY_%E7%B7%A8%E8%BC%AF%E9%A0%81/_edit#%E7%9B%AE%E9%8C%84) <BR>
 ***
 
 
@@ -41,67 +43,133 @@
 ***
  
 
-## 目錄頁的檔案按鈕
+## sub
 
 <details><summary>展開 第一層</summary>
 
 <pre>
-切換到目錄頁時，會讀取目錄頁需要的db資料(歌曲檔名/長度/按鍵數)，再刷新檔案清單元件，
-    接著停止播放歌曲，並處理自動重玩流程。
-檔案按鈕列表，會顯示歌曲資料，目前選擇/上次播放歌曲。
 </pre>
 
-<details><summary>變_目檔</summary>
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/變_目檔L_blocks.png"> <BR>
-</details>
-<details><summary>刷_目</summary>
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/刷_目blocks (1).png"> <BR>
-</details>
-<details><summary>刷_目檔列</summary>
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/刷_目檔列_blocks (2).png"> <BR>
-</details>
-<details><summary>刷_目檔</summary>
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/刷_目檔_blocks (3).png"> <BR>
+<details><summary>截圖</summary>
+
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks_取得輸入方式.png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (1)_is存排db.png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (2)dbkey_排.png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (3)dbkey.png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (4)_dbkey_分.png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (5)_取得dbkey_分數_前.png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (6)_讀webdb_分數.png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (7)_讀入webdb_分數.png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (8)_更新排行_讀取db後.png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (9)_存webdb_分數.png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (10)webdb存檔ok_分.png"> <BR>
+
 </details>
 
-<pre>
-點擊檔案鈕時，會在右方顯示影片/名稱/長度/按鍵數/排行。
-</pre>
-
-<details><summary>OnClick目檔</summary>
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/OnClick目檔_blocks (4).png"> <BR>
-</details>
-<details><summary>OnTimer_播影目</summary>
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/OnTimer_播影目_blocks (5).png"> <BR>
-</details>
-<details><summary>刷新_目前檔案資訊 of目錄頁</summary>
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/刷_目檔目_blocks (6).png"> <BR>
-</details>
-
-[目錄](https://github.com/0pin0/PlayPianoDIY/wiki/%E5%BD%88%E5%A5%8FDIY_%E7%9B%AE%E9%8C%84%E9%A0%81#%E7%9B%AE%E9%8C%84) <BR>
+[目錄](https://github.com/0pin0/PlayPianoDIY/wiki/%E5%BD%88%E5%A5%8FDIY_%E7%B7%A8%E8%BC%AF%E9%A0%81/_edit#%E7%9B%AE%E9%8C%84) <BR>
 <BR><BR><BR><BR></details>
 
-
-
-## 自動重播
+## sub
 
 <details><summary>展開 第一層</summary>
 
 <pre>
-在正常播放完畢時，計時3秒執行播放。 <br>
-播放頁按中止播放，不會重播。 <br>
 </pre>
 
-<details>
-<summary>展開</summary>
-<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/變_要自重_blocks (33).png"> <BR>
-<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/按鈕_設_blocks (34).png"> <BR>
-<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/OnTimer_自動_blocks (35).png"> <BR>
-<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/Do自動_blocks (36).png"> <BR>
+<details><summary>截圖</summary>
+
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (11)_click存檔轉換.png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (12)_存檔轉換版本.png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (13)_全部存檔ok.png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (14)_db全部讀取ok.png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (15)webdb_讀取ok.png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (16)_webdb_存入ok.png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (17)_存webdb欄位.png"> <BR>
+
 </details>
 
+[目錄](https://github.com/0pin0/PlayPianoDIY/wiki/%E5%BD%88%E5%A5%8FDIY_%E7%B7%A8%E8%BC%AF%E9%A0%81/_edit#%E7%9B%AE%E9%8C%84) <BR>
+<BR><BR><BR><BR></details>
 
-[目錄](https://github.com/0pin0/PlayPianoDIY/wiki/%E5%BD%88%E5%A5%8FDIY_%E7%9B%AE%E9%8C%84%E9%A0%81#%E7%9B%AE%E9%8C%84) <BR>
+## sub
+
+<details><summary>展開 第一層</summary>
+
+<pre>
+</pre>
+
+<details><summary>截圖</summary>
+
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (18)_存db時間.png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (19)_存db進.png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (20)刷_存db.png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (21)_add存db進.png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (22)start存取DB進度.png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (23)_hide存取DB進度.png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (24)isUseDB.png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (25)_存取db欄位數.png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (26)_add讀db欄位數.png"> <BR>
+
+</details>
+
+[目錄](https://github.com/0pin0/PlayPianoDIY/wiki/%E5%BD%88%E5%A5%8FDIY_%E7%B7%A8%E8%BC%AF%E9%A0%81/_edit#%E7%9B%AE%E9%8C%84) <BR>
+<BR><BR><BR><BR></details>
+
+## sub
+
+<details><summary>展開 第一層</summary>
+
+<pre>
+</pre>
+
+<details><summary>截圖</summary>
+
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (27)_db位置.png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (28)_clickdb位置鈕.png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (29)_設定db位置.png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (30)_重置db.png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (31)_click存檔鈕.png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (32)存入db.png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (33)_webdb錯誤.png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (34)_click上傳鈕.png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (35)_存入webdb.png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (36)_webdb存檔完成_歌曲.png"> <BR>
+
+</details>
+
+[目錄](https://github.com/0pin0/PlayPianoDIY/wiki/%E5%BD%88%E5%A5%8FDIY_%E7%B7%A8%E8%BC%AF%E9%A0%81/_edit#%E7%9B%AE%E9%8C%84) <BR>
+<BR><BR><BR><BR></details>
+
+## sub
+
+<details><summary>展開 第一層</summary>
+
+<pre>
+</pre>
+
+<details><summary>截圖</summary>
+
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (37)設定_db的按鍵記錄.png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (38)_click讀出按鈕記錄.png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (39)_db的按鈕記錄.png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (40)_目錄的名稱list.png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (41)wb影檔名list.png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (42)影檔名list.png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (43)_音樂檔名list.png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (44)_變_檔案資訊list.png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (45)_初始_檔案列表元件.png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (46)_讀db_目錄.png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (47)_變_最後讀檔.png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (48)_按讀檔鈕.png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (49)_按下_讀檔鈕.png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (50)_讀取db.png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (51)_按鈕_下載.png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (52)_讀入webdb.png"> <BR>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (53)_讀入webdb_歌曲webdb.png"> <BR>
+
+</details>
+
+[目錄](https://github.com/0pin0/PlayPianoDIY/wiki/%E5%BD%88%E5%A5%8FDIY_%E7%B7%A8%E8%BC%AF%E9%A0%81/_edit#%E7%9B%AE%E9%8C%84) <BR>
 <BR><BR><BR><BR></details>
 
 
