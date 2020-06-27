@@ -8,15 +8,6 @@
 編輯頁:左方，中間，右方，gm，設定 <br>
 影片頁: 影片檔，youtube影片
 
-[Code 部份](https://github.com/0pin0/PlayPianoDIY/wiki/%E5%BD%88%E5%A5%8FDIY_%E7%9B%AE%E9%8C%84%E9%A0%81#code-%E9%83%A8%E4%BB%BD) <BR>
-目錄頁的檔案按鈕, 捲動檔案清單 <BR>
-點擊檔案鈕，預覽播放歌曲。預覽播放歌曲 <BR>
-選定歌曲，進行遊戲 <BR>
-中止遊戲，返回目錄 <BR>
-編輯選擇歌曲 <BR>
-切換load頁 <BR>
-自動重播 <BR>
-
 
 <BR><BR>
 ***
