@@ -5,7 +5,8 @@
 # 目錄
 
 [UI 部份](https://github.com/0pin0/PlayPianoDIY/wiki/%E5%BD%88%E5%A5%8FDIY_%E7%9B%AE%E9%8C%84%E9%A0%81#ui-%E9%83%A8%E4%BB%BD) <BR>
-讀取畫面, 在目錄頁顯示log, 目錄頁
+編輯頁:左方，中間，右方，gm，設定 <br>
+影片頁: 影片檔，youtube影片
 
 [Code 部份](https://github.com/0pin0/PlayPianoDIY/wiki/%E5%BD%88%E5%A5%8FDIY_%E7%9B%AE%E9%8C%84%E9%A0%81#code-%E9%83%A8%E4%BB%BD) <BR>
 目錄頁的檔案按鈕, 捲動檔案清單 <BR>
@@ -22,21 +23,20 @@
 # UI 部份
 ***
 
-## 目錄頁
+## 編輯頁
 
 <details>
 <summary>展開 第一層</summary>
-width=600
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/edit.PNG"> <BR>
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/edit2.PNG"> <BR>
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/edit3.PNG"> <BR>
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/edit4.PNG"> <BR>
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/edit_field.PNG"> <BR>
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/edit_gm.PNG"> <BR>
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/edit_gm2.PNG"> <BR>
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/edit_setting.PNG"> <BR>
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/影片.PNG"> <BR>
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/影片2.PNG"> <BR>
+<img width=600 src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/edit.PNG"> <BR>
+<img width=200 src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/edit2.PNG"> <BR>
+<img width=200 src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/edit3.PNG"> <BR>
+<img width=200 src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/edit4.PNG"> <BR>
+<img width=200 src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/edit_field.PNG"> <BR>
+<img width=200 src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/edit_gm.PNG"> <BR>
+<img width=200 src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/edit_gm2.PNG"> <BR>
+<img width=200 src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/edit_setting.PNG"> <BR>
+<img width=600 src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/影片.PNG"> <BR>
+<img width=200 src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/影片2.PNG"> <BR>
 </details>
 
 [目錄](https://github.com/0pin0/PlayPianoDIY/wiki/%E5%BD%88%E5%A5%8FDIY_%E7%9B%AE%E9%8C%84%E9%A0%81#%E7%9B%AE%E9%8C%84) <BR>
