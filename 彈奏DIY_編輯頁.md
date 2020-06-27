@@ -57,48 +57,62 @@
 用輸入方式，作為存入db的key值。
 db分為本地db，webdb。
 排行榜只存第一名。排行資料包含玩家名/正確/miss/錯誤。
-
+點擊目錄檔案鈕，會讀取webdb_分數。
+完成遊戲時，會更新排行，存webdb，完成後呼叫StopPlay的後續流程。
 </pre>
 
 <details><summary>截圖</summary>
-
 <img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks_取得輸入方式.png"> <BR>
 <img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (1)_is存排db.png"> <BR>
 <img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (2)dbkey_排.png"> <BR>
 <img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (3)dbkey.png"> <BR>
 <img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (4)_dbkey_分.png"> <BR>
 <img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (5)_取得dbkey_分數_前.png"> <BR>
-讀webdb_分數 <BR>
-<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (6)_讀webdb_分數.png"> <BR>
-_讀入webdb_分數 <BR>
-<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (7)_讀入webdb_分數.png"> <BR>
-更新排行_讀取db後 <BR>
-<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (8)_更新排行_讀取db後.png"> <BR>
-存webdb_分數 <BR>
-<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (9)_存webdb_分數.png"> <BR>
-webdb存檔ok_分 <BR>
-<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (10)webdb存檔ok_分.png"> <BR>
 
+<details><summary>讀webdb_分數</summary>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (6)_讀webdb_分數.png"> <BR>
+</details>
+<details><summary>讀入webdb_分數</summary>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (7)_讀入webdb_分數.png"> <BR>
+</details>
+<details><summary>更新排行_讀取db後</summary>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (8)_更新排行_讀取db後.png"> <BR>
+</details>
+<details><summary>存webdb_分數</summary>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (9)_存webdb_分數.png"> <BR>
+</details>
+<details><summary>webdb存檔ok_分</summary>
+<img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (10)webdb存檔ok_分.png"> <BR>
+</details>
 </details>
 
 [目錄](https://github.com/0pin0/PlayPianoDIY/wiki/%E5%BD%88%E5%A5%8FDIY_%E7%B7%A8%E8%BC%AF%E9%A0%81#%E7%9B%AE%E9%8C%84https://github.com/0pin0/PlayPianoDIY/wiki/%E5%BD%88%E5%A5%8FDIY_%E7%B7%A8%E8%BC%AF%E9%A0%81#%E7%9B%AE%E9%8C%84) <BR>
 <BR><BR><BR><BR></details>
 
-## sub
+## 共通db流程
 
 <details><summary>展開 第一層</summary>
 
 <pre>
+存檔轉換版本流程，
+本地/webdb 存檔完成，
+存取webdb的底層介面。
 </pre>
 
 <details><summary>截圖</summary>
 
 <img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (11)_click存檔轉換.png"> <BR>
+存檔轉換版本 <br>
 <img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (12)_存檔轉換版本.png"> <BR>
+全部存檔ok <br>
 <img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (13)_全部存檔ok.png"> <BR>
+db全部讀取ok <br>
 <img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (14)_db全部讀取ok.png"> <BR>
+webdb_讀取ok <br>
 <img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (15)webdb_讀取ok.png"> <BR>
+webdb_存入ok <br>
 <img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (16)_webdb_存入ok.png"> <BR>
+存webdb欄位 <br>
 <img src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeDB/blocks (17)_存webdb欄位.png"> <BR>
 
 </details>
