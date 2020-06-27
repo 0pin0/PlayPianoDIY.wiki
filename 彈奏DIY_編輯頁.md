@@ -32,7 +32,7 @@
 <img width=200 src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/影片2.PNG"> <BR>
 </details>
 
-[目錄](https://github.com/0pin0/PlayPianoDIY/wiki/%E5%BD%88%E5%A5%8FDIY_%E7%B7%A8%E8%BC%AF%E9%A0%81/_edit#%E7%9B%AE%E9%8C%84) <BR>
+[目錄](https://github.com/0pin0/PlayPianoDIY/wiki/%E5%BD%88%E5%A5%8FDIY_%E7%B7%A8%E8%BC%AF%E9%A0%81#%E7%9B%AE%E9%8C%84https://github.com/0pin0/PlayPianoDIY/wiki/%E5%BD%88%E5%A5%8FDIY_%E7%B7%A8%E8%BC%AF%E9%A0%81#%E7%9B%AE%E9%8C%84) <BR>
 ***
 
 
@@ -66,7 +66,7 @@
 
 </details>
 
-[目錄](https://github.com/0pin0/PlayPianoDIY/wiki/%E5%BD%88%E5%A5%8FDIY_%E7%B7%A8%E8%BC%AF%E9%A0%81/_edit#%E7%9B%AE%E9%8C%84) <BR>
+[目錄](https://github.com/0pin0/PlayPianoDIY/wiki/%E5%BD%88%E5%A5%8FDIY_%E7%B7%A8%E8%BC%AF%E9%A0%81#%E7%9B%AE%E9%8C%84https://github.com/0pin0/PlayPianoDIY/wiki/%E5%BD%88%E5%A5%8FDIY_%E7%B7%A8%E8%BC%AF%E9%A0%81#%E7%9B%AE%E9%8C%84) <BR>
 <BR><BR><BR><BR></details>
 
 ## sub
@@ -88,7 +88,7 @@
 
 </details>
 
-[目錄](https://github.com/0pin0/PlayPianoDIY/wiki/%E5%BD%88%E5%A5%8FDIY_%E7%B7%A8%E8%BC%AF%E9%A0%81/_edit#%E7%9B%AE%E9%8C%84) <BR>
+[目錄](https://github.com/0pin0/PlayPianoDIY/wiki/%E5%BD%88%E5%A5%8FDIY_%E7%B7%A8%E8%BC%AF%E9%A0%81#%E7%9B%AE%E9%8C%84https://github.com/0pin0/PlayPianoDIY/wiki/%E5%BD%88%E5%A5%8FDIY_%E7%B7%A8%E8%BC%AF%E9%A0%81#%E7%9B%AE%E9%8C%84) <BR>
 <BR><BR><BR><BR></details>
 
 ## sub
@@ -112,7 +112,7 @@
 
 </details>
 
-[目錄](https://github.com/0pin0/PlayPianoDIY/wiki/%E5%BD%88%E5%A5%8FDIY_%E7%B7%A8%E8%BC%AF%E9%A0%81/_edit#%E7%9B%AE%E9%8C%84) <BR>
+[目錄](https://github.com/0pin0/PlayPianoDIY/wiki/%E5%BD%88%E5%A5%8FDIY_%E7%B7%A8%E8%BC%AF%E9%A0%81#%E7%9B%AE%E9%8C%84https://github.com/0pin0/PlayPianoDIY/wiki/%E5%BD%88%E5%A5%8FDIY_%E7%B7%A8%E8%BC%AF%E9%A0%81#%E7%9B%AE%E9%8C%84) <BR>
 <BR><BR><BR><BR></details>
 
 ## sub
@@ -137,7 +137,7 @@
 
 </details>
 
-[目錄](https://github.com/0pin0/PlayPianoDIY/wiki/%E5%BD%88%E5%A5%8FDIY_%E7%B7%A8%E8%BC%AF%E9%A0%81/_edit#%E7%9B%AE%E9%8C%84) <BR>
+[目錄](https://github.com/0pin0/PlayPianoDIY/wiki/%E5%BD%88%E5%A5%8FDIY_%E7%B7%A8%E8%BC%AF%E9%A0%81#%E7%9B%AE%E9%8C%84https://github.com/0pin0/PlayPianoDIY/wiki/%E5%BD%88%E5%A5%8FDIY_%E7%B7%A8%E8%BC%AF%E9%A0%81#%E7%9B%AE%E9%8C%84) <BR>
 <BR><BR><BR><BR></details>
 
 ## sub
@@ -169,7 +169,7 @@
 
 </details>
 
-[目錄](https://github.com/0pin0/PlayPianoDIY/wiki/%E5%BD%88%E5%A5%8FDIY_%E7%B7%A8%E8%BC%AF%E9%A0%81/_edit#%E7%9B%AE%E9%8C%84) <BR>
+[目錄](https://github.com/0pin0/PlayPianoDIY/wiki/%E5%BD%88%E5%A5%8FDIY_%E7%B7%A8%E8%BC%AF%E9%A0%81#%E7%9B%AE%E9%8C%84https://github.com/0pin0/PlayPianoDIY/wiki/%E5%BD%88%E5%A5%8FDIY_%E7%B7%A8%E8%BC%AF%E9%A0%81#%E7%9B%AE%E9%8C%84) <BR>
 <BR><BR><BR><BR></details>
 
 
