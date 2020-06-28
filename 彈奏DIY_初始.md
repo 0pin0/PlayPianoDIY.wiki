@@ -22,7 +22,7 @@ PS:參考CodeInit
 ***
  
 
-## 111
+## 初始流程
 
 <details><summary>展開 第一層</summary>
 
@@ -44,6 +44,26 @@ PS:參考CodeInit
 
 <img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeInit/blocks (4)_init_flag.png"> <BR>
 
+
+</details>
+
+[目錄](https://github.com/0pin0/PlayPianoDIY/wiki/%E5%BD%88%E5%A5%8FDIY_%E7%9B%AE%E9%8C%84%E9%A0%81#%E7%9B%AE%E9%8C%84) <BR>
+<BR><BR><BR><BR></details>
+
+
+
+
+
+## 通用元件EVENT
+
+<details><summary>展開 第一層</summary>
+
+<pre>
+</pre>
+
+
+<details><summary>截圖</summary>
+
 <img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeInit/blocks (5).png"> <BR>
 
 <img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeInit/blocks (6).png"> <BR>
@@ -64,6 +84,24 @@ PS:參考CodeInit
 <img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeInit/blocks (13)b_圖像_到達邊界.png"> <BR>
 </details>
 
+</details>
+
+[目錄](https://github.com/0pin0/PlayPianoDIY/wiki/%E5%BD%88%E5%A5%8FDIY_%E7%9B%AE%E9%8C%84%E9%A0%81#%E7%9B%AE%E9%8C%84) <BR>
+<BR><BR><BR><BR></details>
+
+
+
+
+## 切換階段
+
+<details><summary>展開 第一層</summary>
+
+<pre>
+</pre>
+
+
+<details><summary>截圖</summary>
+
 <img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeInit/blocks (14)_變_階段.png"> <BR>
 
 <img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeInit/blocks (15)_s階段.png"> <BR>
@@ -77,14 +115,11 @@ PS:參考CodeInit
 </details>
 
 <img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeInit/blocks (20).png"> <BR>
+
 </details>
 
 [目錄](https://github.com/0pin0/PlayPianoDIY/wiki/%E5%BD%88%E5%A5%8FDIY_%E7%9B%AE%E9%8C%84%E9%A0%81#%E7%9B%AE%E9%8C%84) <BR>
 <BR><BR><BR><BR></details>
-
-
-
-
 
 
 
