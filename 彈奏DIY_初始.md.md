@@ -29,65 +29,54 @@ PS:參考CodeInit
 <pre>
 </pre>
 
-<details><summary>變_目檔</summary>
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/blocks_Init螢幕.png"> <BR>
+<details><summary>截圖</summary>
+<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeInit/blocks_Init螢幕.png"> <BR>
+<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeInit/blocks (1)_init螢幕.png"> <BR>
+
+
+<details><summary>OnInit螢幕</summary>
+<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeInit/blocks (2)_OnInit螢幕.png"> <BR>
 </details>
-<details><summary>變_目檔</summary>
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/blocks (1)_init螢幕.png"> <BR>
+
+<details><summary>刷新按鈕_of編輯頁</summary>
+<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeInit/blocks (3)_刷新按鈕_of編輯頁.png"> <BR>
 </details>
-<details><summary>變_目檔</summary>
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/blocks (2)_OnInit螢幕.png"> <BR>
+
+<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeInit/blocks (4)_init_flag.png"> <BR>
+
+<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeInit/blocks (5).png"> <BR>
+
+<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeInit/blocks (6).png"> <BR>
+
+<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeInit/blocks (7).png"> <BR>
+
+<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeInit/blocks (8).png"> <BR>
+
+<details><summary>通用元件EVENT</summary>
+<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeInit/blocks (9)_anyBtn_press.png"> <BR>
+
+<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeInit/blocks (10)_anyBtn_放開.png"> <BR>
+
+<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeInit/blocks (11)_anyBtn_Click.png"> <BR>
+
+<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeInit/blocks (12)_anyBall_到邊界.png"> <BR>
+
+<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeInit/blocks (13)b_圖像_到達邊界.png"> <BR>
 </details>
-<details><summary>變_目檔</summary>
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/blocks (3)_刷新按鈕_of編輯頁.png"> <BR>
+
+<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeInit/blocks (14)_變_階段.png"> <BR>
+
+<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeInit/blocks (15)_s階段.png"> <BR>
+
+<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeInit/blocks (16).png"> <BR>
+
+<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeInit/blocks (17).png"> <BR>
+
+<details><summary>刷_切換階段</summary>
+<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeInit/blocks (19)_刷_切換階段.png"> <BR>
 </details>
-<details><summary>變_目檔</summary>
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/blocks (4)_init_flag.png"> <BR>
-</details>
-<details><summary>變_目檔</summary>
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/blocks (5).png"> <BR>
-</details>
-<details><summary>變_目檔</summary>
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/blocks (6).png"> <BR>
-</details>
-<details><summary>變_目檔</summary>
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/blocks (7).png"> <BR>
-</details>
-<details><summary>變_目檔</summary>
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/blocks (8).png"> <BR>
-</details>
-<details><summary>變_目檔</summary>
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/blocks (9)_anyBtn_press.png"> <BR>
-</details>
-<details><summary>變_目檔</summary>
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/blocks (10)_anyBtn_放開.png"> <BR>
-</details>
-<details><summary>變_目檔</summary>
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/blocks (11)_anyBtn_Click.png"> <BR>
-</details>
-<details><summary>變_目檔</summary>
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/blocks (12)_anyBall_到邊界.png"> <BR>
-</details>
-<details><summary>變_目檔</summary>
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/blocks (13)b_圖像_到達邊界.png"> <BR>
-</details>
-<details><summary>變_目檔</summary>
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/blocks (14)_變_階段.png"> <BR>
-</details>
-<details><summary>變_目檔</summary>
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/blocks (15)_s階段.png"> <BR>
-</details>
-<details><summary>變_目檔</summary>
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/blocks (16).png"> <BR>
-</details>
-<details><summary>變_目檔</summary>
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/blocks (17).png"> <BR>
-</details>
-<details><summary>變_目檔</summary>
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/blocks (19)_刷_切換階段.png"> <BR>
-</details>
-<details><summary>變_目檔</summary>
-<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeMenu/blocks (20).png"> <BR>
+
+<img  src="https://github.com/0pin0/PlayPianoDIY/blob/master/UploadPic/CodeInit/blocks (20).png"> <BR>
 </details>
 
 [目錄](https://github.com/0pin0/PlayPianoDIY/wiki/%E5%BD%88%E5%A5%8FDIY_%E7%9B%AE%E9%8C%84%E9%A0%81#%E7%9B%AE%E9%8C%84) <BR>
