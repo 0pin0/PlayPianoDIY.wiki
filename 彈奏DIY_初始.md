@@ -5,13 +5,9 @@
 # 目錄(彈奏DIY_初始)
 
 [Code 部份](https://github.com/0pin0/PlayPianoDIY/wiki/%E5%BD%88%E5%A5%8FDIY_%E7%9B%AE%E9%8C%84%E9%A0%81#code-%E9%83%A8%E4%BB%BD) <BR>
-目錄頁的檔案按鈕, 捲動檔案清單 <BR>
-點擊檔案鈕，預覽播放歌曲。預覽播放歌曲 <BR>
-選定歌曲，進行遊戲 <BR>
-中止遊戲，返回目錄 <BR>
-編輯選擇歌曲 <BR>
-切換load頁 <BR>
-自動重播 <BR>
+初始流程 <BR>
+通用元件EVENT <BR>
+切換階段 <BR>
 
 PS:參考CodeInit
 
@@ -27,6 +23,8 @@ PS:參考CodeInit
 <details><summary>展開 第一層</summary>
 
 <pre>
+開啟APP時，會執行。
+要刷新各個功能及元件/按鈕/FLAG
 </pre>
 
 <details><summary>截圖</summary>
@@ -59,6 +57,8 @@ PS:參考CodeInit
 <details><summary>展開 第一層</summary>
 
 <pre>
+會觸發同類型元件的EVENT，EX:按鈕CLICK
+需要分派給不同的用途流程
 </pre>
 
 
@@ -97,6 +97,7 @@ PS:參考CodeInit
 <details><summary>展開 第一層</summary>
 
 <pre>
+切換階段時要刷新的UI
 </pre>
 
 
