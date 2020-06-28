@@ -1,5 +1,5 @@
 [首頁](https://github.com/0pin0/HomeProj/wiki)
-[返回](https://github.com/0pin0/PlayPianoDIY/wiki)
+[返回](../)
 
 ***
 # 目錄(彈奏DIY_初始)
@@ -128,6 +128,6 @@ PS:參考CodeInit
 <BR><BR>
 ***
 [首頁](https://github.com/0pin0/HomeProj/wiki)
-[返回](https://github.com/0pin0/PlayPianoDIY/wiki)
+[返回](../)
 
 ## END
