@@ -10,6 +10,16 @@ Welcome to the 彈奏DIY wiki!
 [存檔位置](存檔位置) <BR>
 [存檔編碼](存檔編碼) <BR>
 
+播放 
+預告 按鍵 變色
+  球 物件池 上浮
+彈奏 
+錄製 
+答題判定 時間內按鍵 
+  結果題示 語音 圖片 
+排行榜 
+
+
 ***
 [首頁](https://github.com/0pin0/HomeProj/wiki)
 
